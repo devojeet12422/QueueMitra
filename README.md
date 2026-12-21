@@ -6,7 +6,7 @@ Campus office / service-desk queue tokens with live wait-time estimation,
 fair priority for differently-abled visitors and senior citizens, and
 no-show handling.
 
-> **Status:** built and tested locally; **not yet published on GitHub**.
+> **Status:** published with unit tests and a live browser demo (link above).
 > The core logic is dependency-free Python 3.12 (standard library only),
 > with a scripted + interactive CLI demo and a single-file offline HTML
 > demo that mirrors the same rules in JavaScript.
