@@ -1,0 +1,2 @@
+# QueueMitra uses only the Python 3.12 standard library.
+# There are no third-party dependencies to install.
